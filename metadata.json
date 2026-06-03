@@ -1,0 +1,6 @@
+{
+  "name": "Seedance Prompt",
+  "description": "A clever tool to design, refine, and generate high-quality creative prompts specifically styled for Seedance AI manga, anim, dance, and videos.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
